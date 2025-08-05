@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validación de Correo Electrónico</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+    <h1>Validador de Correos Electrónicos</h1>
+    <textarea id="emailInput" placeholder="Escribe una lista de correos, uno por línea..."></textarea>
+    <button onclick="validarEmails()">Validar</button>
+
+    <div class="resultados">
+      <div class="valido">
+        <h2>Correos Válidos</h2>
+        <ul id="listaValidos"></ul>
+      </div>
+      <div class="invalido">
+        <h2> Correos Inválidos</h2>
+        <ul id="listaInvalidos"></ul>
+      </div>
+    </div>
+  </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
